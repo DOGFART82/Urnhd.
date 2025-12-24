@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbit | Professional Funding & Trading Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Orbitron:wght@400;900&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --p-purple: #7c3aed; 
+            --neon-pink: #ff00ff;
+            --neon-cyan: #00f2ff;
+        }
+        body { background-color: #ffffff; color: #0f172a; font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        
+        .cyber-logo {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            letter-spacing: -2px;
+            position: relative;
+            color: #0f172a;
+            text-shadow: 2px 2px 0px var(--neon-cyan), -2px -2px 0px var(--neon-pink);
+        }
+        .cyber-logo span {
+            color: var(--p-purple);
+            filter: drop-shadow(0 0 5px var(--p-purple));
+        }
+
+        .video-wrapper-clean {
+            position: relative; 
+            max-width: 1000px; 
+            margin: 2rem auto;
+            border-radius: 24px; 
+            overflow: hidden; 
+            background: transparent;
+        }
+
+        .pricing-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); color: white !important; cursor: pointer; }
+        .pricing-card:hover { transform: translateY(-12px); box-shadow: 0 30px 60px -12px rgba(124, 58, 237, 0.3); }
+        
+        .card-violet { background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%); }
+        .card-blue { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+        .card-indigo { background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%); }
+        .card-premium { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%); }
+
+        .platform-tag {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(5px);
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 9px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .store-btn { transition: all 0.3s ease; border: 1px solid #e2e8f0; background: #ffffff; }
+        .store-btn:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.05); border-color: #7c3aed; }
+    </style>
+</head>
+<body>
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="flex justify-between items-center p-6 max-w-7xl mx-auto">
+            <div class="text-4xl cyber-logo tracking-tighter">ORB<span>IT</span></div>
+            <div class="hidden md:flex gap-8 font-bold text-sm text-slate-600">
+                <a href="#funding" class="hover:text-purple-600 transition-colors">Funding</a>
+                <a href="#features" class="hover:text-purple-600 transition-colors">Features</a>
+                <a href="#apps" class="hover:text-purple-600 transition-colors">Apps</a>
+                <a href="#faq" class="hover:text-purple-600 transition-colors">FAQ</a>
+            </div>
+            <div id="auth-zone">
+                <!-- هذا الزر سيتغير برمجياً عند التحقق من حالة الدخول -->
+                <a id="login-btn" href="login.html" class="bg-slate-900 text-white px-6 py-2.5 rounded-xl text-xs font-bold hover:bg-purple-700 transition-all shadow-lg inline-block text-center">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="max-w-7xl mx-auto px-6 py-16 text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 text-[10px] font-black tracking-[0.2em] text-[#7c3aed] uppercase bg-purple-50 rounded-full border border-purple-100">
+            <i class="fas fa-shield-alt"></i> <span>Regulated Liquidity Provider</span>
+        </div>
+        <h1 class="text-6xl md:text-8xl font-black mb-8 text-slate-900 tracking-tight leading-[0.95]">
+            Trade Our <span class="text-[#7c3aed]">Capital.</span>
+        </h1>
+        <p class="text-slate-500 text-lg md:text-xl mb-12 max-w-3xl mx-auto font-medium">
+            Instant funded accounts for <b>Quotex, Exness & Pocket Option</b>. No evaluation, no stress. Just trade and earn.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <a href="#funding" class="bg-purple-600 text-white px-10 py-4 rounded-2xl font-black text-sm hover:scale-105 transition-transform shadow-xl shadow-purple-200">Get Funded Now</a>
+            <a href="#apps" class="bg-white text-slate-900 border-2 border-slate-100 px-10 py-4 rounded-2xl font-black text-sm hover:bg-slate-50 transition-colors">Download Apps</a>
+        </div>
+
+        <div class="video-wrapper-clean">
+            <video autoplay muted loop playsinline class="w-full">
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </header>
+
+    <section id="funding" class="max-w-7xl mx-auto px-6 py-10">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-black text-slate-900 mb-4">Instant Funding Plans</h2>
+            <p class="text-slate-500 font-bold">Select the capital that matches your strategy.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="pricing-card card-violet p-8 rounded-[35px] flex flex-col items-center">
+                <div class="flex gap-2 mb-4">
+                    <div class="platform-tag">QX</div><div class="platform-tag">EX</div><div class="platform-tag">PO</div>
+                </div>
+                <h3 class="text-3xl font-black mb-2">$1,000</h3>
+                <div class="text-4xl font-black mb-8">$29</div>
+                <ul class="text-[11px] space-y-3 mb-8 text-white/80 w-full border-t border-white/10 pt-6">
+                    <li><i class="fas fa-check mr-2"></i> 80% Profit Split</li>
+                    <li><i class="fas fa-check mr-2"></i> $50 Max Daily Loss</li>
+                </ul>
+                <a href="1000.html" class="w-full bg-white text-purple-600 py-4 rounded-2xl font-black text-center hover:bg-slate-100 transition-colors">Buy Account</a>
+            </div>
+
+             <div class="pricing-card card-blue p-8 rounded-[35px] flex flex-col items-center">
+                <div class="flex gap-2 mb-4">
+                    <div class="platform-tag">QX</div><div class="platform-tag">EX</div><div class="platform-tag">PO</div>
+                </div>
+                <h3 class="text-3xl font-black mb-2">$2,000</h3>
+                <div class="text-4xl font-black mb-8">$49</div>
+                <ul class="text-[11px] space-y-3 mb-8 text-white/80 w-full border-t border-white/10 pt-6">
+                    <li><i class="fas fa-check mr-2"></i> 85% Profit Split</li>
+                    <li><i class="fas fa-check mr-2"></i> $100 Max Daily Loss</li>
+                </ul>
+                <a href="2000.html" class="w-full bg-white text-blue-600 py-4 rounded-2xl font-black text-center hover:bg-slate-100 transition-colors">Buy Account</a>
+            </div>
+
+            <div class="pricing-card card-indigo p-8 rounded-[35px] flex flex-col items-center">
+                <div class="flex gap-2 mb-4">
+                    <div class="platform-tag">QX</div><div class="platform-tag">EX</div><div class="platform-tag">PO</div>
+                </div>
+                <h3 class="text-3xl font-black mb-2">$5,000</h3>
+                <div class="text-4xl font-black mb-8">$100</div>
+                <ul class="text-[11px] space-y-3 mb-8 text-white/80 w-full border-t border-white/10 pt-6">
+                    <li><i class="fas fa-check mr-2"></i> 90% Profit Split</li>
+                    <li><i class="fas fa-check mr-2"></i> $250 Max Daily Loss</li>
+                </ul>
+                <a href="5000.html" class="w-full bg-white text-indigo-600 py-4 rounded-2xl font-black text-center hover:bg-slate-100 transition-colors">Buy Account</a>
+            </div>
+
+            <div class="pricing-card card-premium p-8 rounded-[35px] flex flex-col items-center relative overflow-hidden ring-4 ring-yellow-400/20">
+                <div class="absolute top-4 right-[-30px] bg-yellow-400 text-black text-[8px] font-black py-1 px-10 rotate-45">BEST VALUE</div>
+                <div class="flex gap-2 mb-4">
+                    <div class="platform-tag">QX</div><div class="platform-tag">EX</div><div class="platform-tag">PO</div>
+                </div>
+                <h3 class="text-3xl font-black mb-2">$10,000</h3>
+                <div class="text-4xl font-black mb-8">$179</div>
+                <ul class="text-[11px] space-y-3 mb-8 text-white/80 w-full border-t border-white/10 pt-6">
+                    <li><i class="fas fa-star text-yellow-400 mr-2"></i> 90% Profit Split</li>
+                    <li><i class="fas fa-star text-yellow-400 mr-2"></i> $500 Max Daily Loss</li>
+                </ul>
+                <a href="10000.html" class="w-full bg-yellow-400 text-black py-4 rounded-2xl font-black text-center hover:bg-yellow-300 transition-colors">Buy Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="apps" class="max-w-7xl mx-auto px-6 py-20 bg-slate-50 rounded-[50px] mb-20">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-black text-slate-900 mb-2">Download Official Apps</h2>
+            <p class="text-slate-400 font-bold">Manage your trades on the go with our partner apps</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            <a href="https://play.google.com/store/apps/details?id=io.quotex.x" target="_blank" class="store-btn p-6 rounded-3xl flex items-center gap-5 group">
+                <div class="w-14 h-14 bg-slate-900 rounded-2xl flex items-center justify-center text-white text-2xl"><i class="fab fa-google-play"></i></div>
+                <div class="flex flex-col">
+                    <span class="text-[10px] text-slate-400 font-black uppercase">Get it on</span>
+                    <span class="text-xl font-black text-slate-900">Quotex Play</span>
+                </div>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.exness.android.pa" target="_blank" class="store-btn p-6 rounded-3xl flex items-center gap-5 group">
+                <div class="w-14 h-14 bg-yellow-500 rounded-2xl flex items-center justify-center text-white text-2xl"><i class="fab fa-google-play"></i></div>
+                <div class="flex flex-col">
+                    <span class="text-[10px] text-slate-400 font-black uppercase">Get it on</span>
+                    <span class="text-xl font-black text-slate-900">Exness Play</span>
+                </div>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.pocketoption.broker" target="_blank" class="store-btn p-6 rounded-3xl flex items-center gap-5 group">
+                <div class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center text-white text-2xl"><i class="fab fa-google-play"></i></div>
+                <div class="flex flex-col">
+                    <span class="text-[10px] text-slate-400 font-black uppercase">Get it on</span>
+                    <span class="text-xl font-black text-slate-900">Pocket Play</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div>
+                <div class="text-4xl cyber-logo italic mb-4 !text-white">ORB<span>IT</span></div>
+                <p class="text-slate-500 max-w-sm font-medium">Professional infrastructure for funded traders worldwide.</p>
+            </div>
+            <div class="flex gap-8 text-xs font-bold text-slate-400">
+                <a href="#" class="hover:text-white transition-colors">Risk Disclosure</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-white/5 mt-16 pt-8 text-center text-slate-600 text-[9px] font-bold uppercase tracking-[0.4em]">
+            Orbit Funded Solutions © 2024
+        </div>
+    </footer>
+
+    <script>
+        const TG_TOKEN = "8519058845:AAGXBpxFwRCPgx0RrQv8ui2pTFgWWfTnKDA";
+        const CHAT_ID = "8271446244";
+
+        function checkAuthStatus() {
+            // ملاحظة: لجعل هذا يعمل، يجب أن تضع في ملف login.html سطراً برمجياً عند نجاح الدخول:
+            // localStorage.setItem('isAuthorized', 'true');
+            const isAuth = localStorage.getItem('isAuthorized');
+            const loginBtn = document.getElementById('login-btn');
+
+            if (isAuth === 'true') {
+                loginBtn.innerText = 'Authorized';
+                loginBtn.classList.remove('bg-slate-900');
+                loginBtn.classList.add('bg-green-600');
+                loginBtn.href = '#'; // تغيير الوجهة لأن المستخدم مسجل دخول بالفعل
+                
+                // إضافة وظيفة لتسجيل الخروج عند الضغط عليه (اختياري)
+                loginBtn.onclick = function() {
+                    if(confirm("Do you want to logout?")) {
+                        localStorage.removeItem('isAuthorized');
+                        location.reload();
+                    }
+                };
+            }
+        }
+
+        async function notifyTelegram() {
+            let isOld = localStorage.getItem('visited');
+            let userType = isOld ? "🔙 Returning User" : "🆕 New User";
+            localStorage.setItem('visited', 'true');
+
+            try {
+                const ipRes = await fetch('https://ipapi.co/json/');
+                const data = await ipRes.json();
+
+                const message = `
+🚀 *Platform Access Notification*
+━━━━━━━━━━━━━━
+👤 *User Type:* ${userType}
+🌐 *IP Address:* \`${data.ip}\`
+📍 *Location:* ${data.city}, ${data.country_name}
+🏢 *ISP:* ${data.org}
+📱 *Device:* ${navigator.platform}
+🕒 *Time:* ${new Date().toLocaleString()}
+━━━━━━━━━━━━━━
+                `;
+
+                fetch(`https://api.telegram.org/bot${TG_TOKEN}/sendMessage`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ chat_id: CHAT_ID, text: message, parse_mode: 'Markdown' })
+                });
+            } catch (e) {}
+        }
+
+        window.onload = function() {
+            notifyTelegram();
+            checkAuthStatus();
+        };
+    </script>
+</body>
+</html>
+
